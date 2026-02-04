@@ -40,7 +40,7 @@ const App = ()=>{
     <div>
       <h1>This is my first React App.</h1>
 
-      {/* <Button></Button> */}
+      <Button title= "Buy me"></Button>
       <button onClick={()=>setfirst(first + 1)}>{first}</button>
       <button onClick={()=>setname("Josh")}>{name}</button>
 
